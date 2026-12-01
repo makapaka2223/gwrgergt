@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "obsidianfarm",
+  "version": "${version}",
+  "name": "Obsidian Portal Farm",
+  "description": "Automatyczna farma obsydianu z portali: Nether -> kopanie -> /home -> portal.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.obsidianfarm.ObsidianFarmClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
